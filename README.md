@@ -1,11 +1,11 @@
-# Le calendrier de Mamie
+# Le calendrier de Poupette
 
-Un cadeau de Noël pour Mamie : un « calendrier de l'après » en forme de **maison en bois sous la neige, avec un toit en ardoise**. Elle a une fenêtre pour chaque jour de janvier, numérotée du rez-de-chaussée (le 1er) jusqu'aux lucarnes du toit (le 31). Derrière chaque fenêtre, il y a un petit mot, une photo ou un message vocal de quelqu'un de la famille.
+Un cadeau de Noël pour Poupette : un « calendrier de l'après » en forme de **maison en bois sous la neige, avec un toit en ardoise**. Elle a une fenêtre pour chaque jour de janvier, numérotée du rez-de-chaussée (le 1er) jusqu'aux lucarnes du toit (le 31). Derrière chaque fenêtre, il y a un petit mot, une photo ou un message vocal de quelqu'un de la famille.
 
 - **Quand on touche une fenêtre**, elle s'ouvre et on zoome à l'intérieur, jusqu'à voir le mot, devant des rideaux, dans la lumière d'une lampe.
-- **La porte d'entrée, avec sa couronne**, contient le mot de Noël de toute la famille. Avant le 1er janvier, la barre du bas affiche « Joyeux Noël, Mamie ! » et le nombre de jours qui restent.
+- **La porte d'entrée, avec sa couronne**, contient le mot de Noël de toute la famille. Avant le 1er janvier, la barre du bas affiche « Joyeux Noël, Poupette ! » et le nombre de jours qui restent.
 - **En janvier**, la fenêtre du jour porte un ruban rouge. La barre du bas a un gros bouton « Ouvrir ma fenêtre du jour », qui amène à la bonne fenêtre et l'ouvre.
-- **Les fenêtres ouvertes restent allumées**, avec leurs rideaux, et se relisent quand on veut. À la fin du mois, toute la maison est éclairée. Une fenêtre oubliée garde son ruban rouge, pour que Mamie puisse la rattraper.
+- **Les fenêtres ouvertes restent allumées**, avec leurs rideaux, et se relisent quand on veut. À la fin du mois, toute la maison est éclairée. Une fenêtre oubliée garde son ruban rouge, pour que Poupette puisse la rattraper.
 - Un bouton **« Écouter »** lit le mot à voix haute. Si quelqu'un a enregistré un vrai message vocal, c'est ce message qui est joué.
 - Les textes sont grands et la police est faite pour les personnes qui voient mal. Sur téléphone, la maison a 3 fenêtres par étage. Sur tablette et ordinateur, elle en a 5.
 
@@ -32,7 +32,7 @@ Il n'y a qu'**un seul fichier à modifier : `contenu.js`**. Chaque jour ressembl
 - `photo` : facultatif. C'est le nom d'une photo rangée dans le dossier `photos/`.
 - `audio` : facultatif. C'est un message vocal en `.mp3`, rangé dans un dossier `sons/`.
 
-Si un jour reste vide, Mamie voit le « mot par défaut » (« Aujourd'hui, on pense tous très fort à toi »).
+Si un jour reste vide, Poupette voit le « mot par défaut » (« Aujourd'hui, on pense tous très fort à toi »).
 
 **Les mots actuels sont des exemples.** Quand tout est rempli, mets `exemple: false` pour retirer la petite note en bas de page.
 
@@ -51,7 +51,7 @@ Si un jour reste vide, Mamie voit le « mot par défaut » (« Aujourd'hui, on p
 
 Message à envoyer sur le groupe de la famille :
 
-> Coucou tout le monde ! Pour Noël, je prépare une surprise pour Mamie : une application en forme de maison, avec une fenêtre à ouvrir chaque jour de janvier, comme un calendrier de l'Avent. Derrière chaque fenêtre, il y aura un petit mot, une photo ou un message vocal de l'un de nous.
+> Coucou tout le monde ! Pour Noël, je prépare une surprise pour Poupette : une application en forme de maison, avec une fenêtre à ouvrir chaque jour de janvier, comme un calendrier de l'Avent. Derrière chaque fenêtre, il y aura un petit mot, une photo ou un message vocal de l'un de nous.
 >
 > Je vous ai attribué des jours (voir ci-dessous). Pour chaque jour, envoyez-moi **avant le 18 décembre** :
 > - un petit mot (2 à 5 phrases : un souvenir, une blague, une question à lui poser, un mot d'amour…)
@@ -98,7 +98,7 @@ Planning à remplir (environ 4 à 5 jours par personne) :
 
 Idées de mots : un souvenir avec elle, une question sur sa vie (« comment as-tu rencontré Papi ? »), une blague des petits, une photo du quotidien, une recette qu'on a refaite, un « merci pour… », un petit défi (« appelle Léo, il a une surprise »).
 
-## Installer sur la tablette de Mamie
+## Installer sur la tablette de Poupette
 
 Une fois l'application en ligne :
 
@@ -111,7 +111,7 @@ Une icône « Calendrier » apparaît alors, comme une vraie application. Les fe
 
 L'application est faite de simples fichiers : il suffit de les héberger sur un service de pages web gratuit, comme GitHub Pages ou Netlify.
 
-Attention à la vie privée : toute personne qui a le lien peut voir les photos. Ne le partage qu'avec Mamie et la famille.
+Attention à la vie privée : toute personne qui a le lien peut voir les photos. Ne le partage qu'avec Poupette et la famille.
 
 ## Avant de l'offrir
 
@@ -120,4 +120,4 @@ Attention à la vie privée : toute personne qui a le lien peut voir les photos.
 - [ ] `annee` correspond bien au mois de janvier qui arrive
 - [ ] Vérification de toutes les fenêtres avec `#apercu`
 - [ ] Application installée sur l'écran d'accueil de la tablette
-- [ ] Le jour de Noël, montrer à Mamie le bouton « Ouvrir la porte de Noël » 🎄
+- [ ] Le jour de Noël, montrer à Poupette le bouton « Ouvrir la porte de Noël » 🎄

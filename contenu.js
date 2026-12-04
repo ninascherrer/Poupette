@@ -8,13 +8,13 @@
     audio  : (facultatif) le chemin d'un message vocal .mp3 rangé dans le dossier sons/
 
   Attention : chaque bloc se termine par une virgule, et les textes sont entre guillemets "...".
-  Si un jour est vide, Mamie verra le « motParDefaut ».
+  Si un jour est vide, Poupette verra le « motParDefaut ».
 
   Les mots ci-dessous sont des EXEMPLES : remplace-les par les vrais,
   puis passe « exemple » à false.
 */
 window.CALENDRIER = {
-  pourQui: "Mamie",
+  pourQui: "Poupette",
   annee: 2027,
   mois: 1,
   exemple: true,
@@ -24,7 +24,7 @@ window.CALENDRIER = {
 
   motDeNoel: {
     de: "Toute la famille",
-    texte: "Joyeux Noël Mamie !\nCette année, ton cadeau dure tout un mois. Chaque jour de janvier, une nouvelle fenêtre de la maison s’ouvrira sur un petit mot ou une photo de l’un de nous.\nComme ça, même quand on est loin, on est un peu avec toi tous les jours. On t’aime."
+    texte: "Joyeux Noël Poupette !\nCette année, ton cadeau dure tout un mois. Chaque jour de janvier, une nouvelle fenêtre de la maison s’ouvrira sur un petit mot ou une photo de l’un de nous.\nComme ça, même quand on est loin, on est un peu avec toi tous les jours. On t’aime."
   },
 
   motParDefaut: {
@@ -35,7 +35,7 @@ window.CALENDRIER = {
   jours: {
     1: {
       de: "Toute la famille",
-      texte: "Bonne année Mamie ! Première fenêtre, premier jour de l’année. On te souhaite plein de santé, de rires et de bons repas tous ensemble."
+      texte: "Bonne année Poupette ! Première fenêtre, premier jour de l’année. On te souhaite plein de santé, de rires et de bons repas tous ensemble."
     },
     2: {
       de: "Claire, ta fille",
@@ -48,7 +48,7 @@ window.CALENDRIER = {
     },
     4: {
       de: "Thomas, ton petit-fils",
-      texte: "Coucou Mamie ! Premier lundi de l’année, c’est la reprise des cours. Je pense à tes crêpes pour me donner du courage. Je t’appelle dimanche, promis."
+      texte: "Coucou Poupette ! Premier lundi de l’année, c’est la reprise des cours. Je pense à tes crêpes pour me donner du courage. Je t’appelle dimanche, promis."
     },
     5: {
       de: "Marc, ton fils",
@@ -77,7 +77,7 @@ window.CALENDRIER = {
     },
     11: {
       de: "Léo, ton arrière-petit-fils",
-      texte: "Mamie, je sais faire mes lacets tout seul maintenant. Je te montrerai quand on viendra."
+      texte: "Poupette, je sais faire mes lacets tout seul maintenant. Je te montrerai quand on viendra."
     },
     12: {
       de: "Marc, ton fils",
@@ -114,7 +114,7 @@ window.CALENDRIER = {
     },
     20: {
       de: "Emma, ta petite-fille",
-      texte: "Ton conseil de l’été dernier, « ne te couche jamais fâchée », m’a vraiment servi cette semaine. Merci Mamie."
+      texte: "Ton conseil de l’été dernier, « ne te couche jamais fâchée », m’a vraiment servi cette semaine. Merci Poupette."
     },
     21: {
       de: "Julie, ta petite-fille",
@@ -159,7 +159,7 @@ window.CALENDRIER = {
     },
     31: {
       de: "Toute la famille",
-      texte: "Dernière fenêtre, tout en haut de la maison ! Le calendrier est terminé, mais pas les mots doux : on va continuer à t’écrire, à t’appeler et à venir te voir.\nMerci d’être notre Mamie. On t’aime très fort."
+      texte: "Dernière fenêtre, tout en haut de la maison ! Le calendrier est terminé, mais pas les mots doux : on va continuer à t’écrire, à t’appeler et à venir te voir.\nMerci d’être notre Poupette. On t’aime très fort."
     }
   }
 };

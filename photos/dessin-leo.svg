@@ -37,7 +37,7 @@
     </g>
   </g>
   <g font-family="'Comic Sans MS','Chalkboard SE','Marker Felt',cursive" font-weight="700" font-size="44">
-    <text x="372" y="214" fill="#7b4fa0" transform="rotate(-5 430 200)">MAMIE</text>
+    <text x="430" y="214" text-anchor="middle" font-size="38" fill="#7b4fa0" transform="rotate(-5 430 200)">POUPETTE</text>
     <text x="530" y="318" fill="#2f6fd0" transform="rotate(4 560 300)">LÉO</text>
   </g>
 </svg>
