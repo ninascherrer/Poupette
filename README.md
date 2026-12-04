@@ -6,7 +6,7 @@ Un cadeau de Noël pour Poupette : un « calendrier de l'après » en forme de *
 - **La porte d'entrée, avec sa couronne**, contient le mot de Noël de toute la famille. Avant le 1er janvier, la barre du bas affiche « Joyeux Noël, Poupette ! » et le nombre de jours qui restent.
 - **En janvier**, la fenêtre du jour porte un ruban rouge. La barre du bas a un gros bouton « Ouvrir ma fenêtre du jour », qui amène à la bonne fenêtre et l'ouvre.
 - **Les fenêtres ouvertes restent allumées**, avec leurs rideaux, et se relisent quand on veut. À la fin du mois, toute la maison est éclairée. Une fenêtre oubliée garde son ruban rouge, pour que Poupette puisse la rattraper.
-- Un bouton **« Écouter »** lit le mot à voix haute. Si quelqu'un a enregistré un vrai message vocal, c'est ce message qui est joué.
+- Si quelqu'un a enregistré un **vrai message vocal**, un bouton « Écouter » apparaît pour l'entendre. Il n'y a pas de voix de synthèse.
 - Les textes sont grands et la police est faite pour les personnes qui voient mal. Sur téléphone, la maison a 3 fenêtres par étage. Sur tablette et ordinateur, elle en a 5.
 
 ## Voir le prototype
@@ -27,7 +27,7 @@ Il n'y a qu'**un seul fichier à modifier : `contenu.js`**. Chaque jour ressembl
 },
 ```
 
-- `de` : qui envoie le mot. Ce qui est avant la virgule sert au nom lu à voix haute (« Julie »).
+- `de` : qui envoie le mot. Ce qui est avant la virgule sert de prénom court (« Julie »).
 - `texte` : le mot. `\n` permet de passer à la ligne.
 - `photo` : facultatif. C'est le nom d'une photo rangée dans le dossier `photos/`.
 - `audio` : facultatif. C'est un message vocal en `.mp3`, rangé dans un dossier `sons/`.
@@ -46,14 +46,7 @@ Si un jour reste vide, Poupette voit le « mot par défaut » (« Aujourd'hui, o
 
 - Enregistre-les au format `.mp3`. Les mémos vocaux de l'iPhone sont en `.m4a` : il faut les convertir en `.mp3`, par exemple avec un convertisseur en ligne.
 - Une minute maximum, c'est mieux : court et tendre.
-
-## La voix du bouton « Écouter »
-
-Le bouton « Écouter » prend automatiquement la voix française la plus naturelle de l'appareil.
-
-- **Le plus humain : un vrai message vocal.** Chacun peut enregistrer son mot avec son téléphone (dictaphone, mémo vocal ou message WhatsApp) et me l'envoyer. Poupette entendra alors la vraie voix de la personne au lieu d'une voix de synthèse. C'est le champ `audio` décrit plus haut.
-- **Sur iPad ou iPhone**, on peut installer une voix bien plus naturelle, gratuitement : *Réglages → Accessibilité → Contenu énoncé → Voix → Français*, puis télécharger une voix « améliorée » ou « premium » (par exemple Audrey ou Thomas). L'application la choisira toute seule.
-- **Sur Android**, la voix « Google français » est déjà assez naturelle. Si elle sonne robotique : *Paramètres → Synthèse vocale* (ou *Sortie de la synthèse vocale*) → moteur Google → installer les données vocales en français.
+- Le bouton « Écouter » n'apparaît que les jours qui ont un message vocal. Les autres jours, la fenêtre montre simplement le mot et la photo.
 
 ## Organiser la famille
 

@@ -81,6 +81,7 @@ html.zoom #neige{opacity:0}
 .actions.seul{grid-template-columns:minmax(0,1fr)}
 .actions .big{display:flex;align-items:center;justify-content:center}
 .actions .big svg{margin-right:10px;flex:none}
+.actions .big[hidden]{display:none}
 .toast{position:fixed;left:50%;top:max(16px,env(safe-area-inset-top));z-index:50;width:-webkit-max-content;width:max-content;max-width:calc(100% - 32px);padding:14px 20px;border-radius:14px;background:#fffdf8;color:#1d2a44;font-size:19px;font-weight:700;box-shadow:0 6px 24px rgba(0,0,0,.4);opacity:0;-webkit-transform:translate(-50%,-12px);transform:translate(-50%,-12px);transition:opacity .25s,transform .25s;pointer-events:none}
 .toast.vu{opacity:1;-webkit-transform:translate(-50%,0);transform:translate(-50%,0)}
 @media (min-width:600px){.bj{grid-template-columns:minmax(0,1fr) auto}.bj .big{min-width:300px}}
@@ -482,7 +483,7 @@ window.demarrer = function () {
     else { ph.removeAttribute('src'); ph.hidden = true; }
     $('l-texte').textContent = typo(m.texte);
     $('l-sig').textContent = m.de || '';
-    var parle = !!m.audio || 'speechSynthesis' in window;
+    var parle = !!m.audio;
     $('b-ecoute').hidden = !parle;
     $('actions').className = 'actions' + (parle ? '' : ' seul');
     $('t-ecoute').textContent = 'Écouter';
@@ -522,7 +523,6 @@ window.demarrer = function () {
 
   function taire() {
     if (son) { son.pause(); son = null; }
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
     $('t-ecoute').textContent = 'Écouter';
   }
 
@@ -551,48 +551,15 @@ window.demarrer = function () {
     }, reduit() ? 0 : 330);
   }
 
-  /* choisit la voix française la plus naturelle disponible sur l'appareil */
-  function noteVoix(x) {
-    var n = x.name, s = 0;
-    if (/natural|neural|naturel/i.test(n)) s += 60;
-    if (/premium/i.test(n)) s += 50;
-    if (/enhanced|amélior/i.test(n)) s += 40;
-    if (/google/i.test(n)) s += 30;
-    if (/online/i.test(n)) s += 10;
-    if (/audrey|amélie|aurélie|thomas|marie|denise|henri|vivienne|eloise|remy|rémy|julie|paul/i.test(n)) s += 8;
-    if (/^fr[-_]fr/i.test(x.lang)) s += 5;
-    if (/compact|eloquence|grandma|grandpa|grand-mère|grand-père|eddy|flo|reed|rocko|sandy|shelley|espeak/i.test(n)) s -= 40;
-    return s;
-  }
-  function meilleureVoix() {
-    var v = [];
-    try { v = speechSynthesis.getVoices() || []; } catch (e) { return null; }
-    v = v.filter(function (x) { return /^fr/i.test(x.lang); });
-    if (!v.length) return null;
-    v.sort(function (a, b) { return noteVoix(b) - noteVoix(a); });
-    return v[0];
-  }
-  if ('speechSynthesis' in window) {
-    try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = function () { speechSynthesis.getVoices(); }; } catch (e) {}
-  }
-
   function ecouter() {
     if (!courant) return;
     var m = courant.m;
-    if (son || ('speechSynthesis' in window && speechSynthesis.speaking)) { taire(); return; }
-    if (m.audio) {
-      son = new Audio(m.audio);
-      son.onended = taire;
-      var p = son.play();
-      if (p && p.catch) p.catch(function () { son = null; toast('Le son n’a pas pu démarrer.'); });
-    } else {
-      var u = new SpeechSynthesisUtterance(m.texte + '. ' + (m.de ? 'De la part de ' + m.de + '.' : ''));
-      var voix = meilleureVoix();
-      if (voix) { u.voice = voix; u.lang = voix.lang; } else u.lang = 'fr-FR';
-      u.rate = .92;
-      u.onend = taire;
-      speechSynthesis.speak(u);
-    }
+    if (son) { taire(); return; }
+    if (!m.audio) return;
+    son = new Audio(m.audio);
+    son.onended = taire;
+    var p = son.play();
+    if (p && p.catch) p.catch(function () { son = null; $('t-ecoute').textContent = 'Écouter'; toast('Le son n’a pas pu démarrer.'); });
     $('t-ecoute').textContent = 'Arrêter';
   }
 
