@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <pattern id="vichy" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#fff"/>
+      <rect width="24" height="48" fill="#e8475c" opacity=".55"/>
+      <rect width="48" height="24" fill="#e8475c" opacity=".55"/>
+    </pattern>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3b8"/><stop offset="1" stop-color="#f1d49b"/></linearGradient>
+    <linearGradient id="flanc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9732e"/><stop offset=".45" stop-color="#d9973f"/><stop offset="1" stop-color="#a5622a"/></linearGradient>
+    <radialGradient id="dessus" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#f2c26a"/><stop offset="1" stop-color="#cf8b37"/></radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#mur)"/>
+  <rect x="560" y="40" width="170" height="210" rx="10" fill="#fff" opacity=".55"/>
+  <rect x="575" y="55" width="140" height="180" rx="6" fill="#bfe0f2"/>
+  <path d="M575 190 Q620 150 660 185 T715 175 V235 H575Z" fill="#8cc49a"/>
+  <path d="M0 330 H800 V600 H0Z" fill="url(#vichy)"/>
+  <path d="M0 330 H800 V600 H0Z" fill="#000" opacity=".04"/>
+  <ellipse cx="400" cy="470" rx="250" ry="62" fill="#000" opacity=".12"/>
+  <ellipse cx="400" cy="455" rx="240" ry="58" fill="#f4f4f2"/>
+  <ellipse cx="400" cy="448" rx="196" ry="44" fill="#fff"/>
+  <g transform="rotate(-4 400 400)">
+    <path d="M232 352 V432 A168 40 0 0 0 568 432 V352Z" fill="url(#flanc)"/>
+    <ellipse cx="400" cy="352" rx="168" ry="40" fill="url(#dessus)"/>
+    <path d="M300 340 Q330 330 352 345 M420 330 Q450 322 478 336 M370 368 Q392 360 410 372" fill="none" stroke="#b8732e" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+    <g fill="#fff" opacity=".9">
+      <circle cx="330" cy="352" r="3"/><circle cx="352" cy="338" r="2.5"/><circle cx="390" cy="350" r="3"/>
+      <circle cx="430" cy="342" r="2.5"/><circle cx="462" cy="356" r="3"/><circle cx="410" cy="366" r="2.5"/>
+      <circle cx="372" cy="330" r="2.5"/><circle cx="488" cy="342" r="2"/><circle cx="310" cy="364" r="2"/>
+    </g>
+  </g>
+  <g transform="translate(650 470) rotate(-28)">
+    <rect x="-6" y="-90" width="12" height="120" rx="6" fill="#c9ccd3"/>
+    <path d="M-12 -150 V-110 Q-12 -90 0 -90 Q12 -90 12 -110 V-150 M-4 -150 V-112 M4 -150 V-112" fill="none" stroke="#c9ccd3" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

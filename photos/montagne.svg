@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8fdb"/><stop offset="1" stop-color="#d4e9fc"/></linearGradient>
+    <linearGradient id="neige" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e7f5"/></linearGradient>
+    <g id="sapin">
+      <path d="M0 -78 L28 -24 H15 L36 18 H-36 L-15 -24 H-28Z" fill="#1f6149"/>
+      <path d="M0 -78 L-28 -24 H-15 L-36 18 H0Z" fill="#174c3a"/>
+      <path d="M0 -78 L11 -56 L-11 -56Z M-15 -24 L15 -24 L19 -16 L-19 -16Z" fill="#fff"/>
+      <rect x="-5" y="18" width="10" height="14" fill="#5b3a26"/>
+    </g>
+  </defs>
+  <rect width="800" height="600" fill="url(#ciel)"/>
+  <circle cx="650" cy="108" r="70" fill="#fff8d6" opacity=".35"/>
+  <circle cx="650" cy="108" r="44" fill="#fff6cc"/>
+  <path d="M0 330 L120 215 L210 290 L330 150 L450 280 L565 185 L690 300 L800 230 V600 H0Z" fill="#a9c4e2"/>
+  <path d="M330 150 L450 280 L400 290Z M565 185 L690 300 L640 300Z M120 215 L210 290 L170 292Z" fill="#8fb0d6"/>
+  <path d="M330 150 L298 188 L316 184 L332 199 L346 182 L366 190Z M565 185 L538 214 L556 210 L568 222 L582 208 L598 214Z M120 215 L96 238 L112 236 L124 246 L136 234 L150 240Z" fill="#fff"/>
+  <path d="M-20 430 L210 245 L330 345 L470 225 L640 375 L820 290 V600 H-20Z" fill="#6c8db8"/>
+  <path d="M210 245 L330 345 L270 360Z M470 225 L640 375 L560 390Z" fill="#577aa6"/>
+  <path d="M210 245 L172 276 L194 272 L212 290 L230 272 L252 280Z M470 225 L430 262 L454 256 L472 276 L494 256 L518 266Z" fill="#fff"/>
+  <path d="M0 455 Q210 395 430 438 T800 420 V600 H0Z" fill="url(#neige)"/>
+  <path d="M520 425 C470 470 390 480 320 520 S220 590 200 600" fill="none" stroke="#b9cde3" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+  <use xlink:href="#sapin" transform="translate(90 470) scale(1.15)"/>
+  <use xlink:href="#sapin" transform="translate(150 492) scale(.85)"/>
+  <use xlink:href="#sapin" transform="translate(690 455) scale(1.2)"/>
+  <use xlink:href="#sapin" transform="translate(745 480) scale(.8)"/>
+  <use xlink:href="#sapin" transform="translate(620 470) scale(.7)"/>
+  <g transform="translate(520 414) rotate(18)">
+    <path d="M-34 30 L36 30" stroke="#e23c4f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-6 28 L-2 6 L10 6 L8 28" fill="#283a5c"/>
+    <path d="M-10 6 Q-12 -22 2 -26 Q16 -22 14 6Z" fill="#e23c4f"/>
+    <circle cx="2" cy="-36" r="10" fill="#f2c7a5"/>
+    <path d="M-9 -38 Q2 -56 13 -38Z" fill="#2c6fd6"/>
+    <circle cx="2" cy="-52" r="5" fill="#fff"/>
+    <path d="M12 -12 L34 22 M-8 -10 L-30 22" stroke="#283a5c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

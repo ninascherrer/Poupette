@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#fffdf6"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 520 Q60 500 100 522 T180 516 T260 524 T340 514 T420 524 T500 516 T580 524 T660 514 T740 522 T790 516" stroke="#4caf50" stroke-width="10"/>
+    <path d="M30 545 l10 -22 M70 548 l8 -24 M120 546 l6 -22 M300 548 l9 -24 M480 548 l7 -22 M620 548 l9 -24 M720 546 l8 -22" stroke="#66bb6a" stroke-width="6"/>
+    <g stroke="#f9c22e" stroke-width="7">
+      <circle cx="660" cy="110" r="52" fill="#ffd84d"/>
+      <path d="M660 30 V8 M660 190 V212 M580 110 H556 M740 110 H764 M604 54 L588 38 M716 54 L732 38 M604 166 L588 182 M716 166 L732 182"/>
+    </g>
+    <path d="M90 515 V320 H290 V515" stroke="#8d5a2b" stroke-width="8" fill="#f3d7a8"/>
+    <path d="M70 330 L190 220 L310 330Z" stroke="#d93a2b" stroke-width="8" fill="#ef6a55"/>
+    <path d="M168 515 V430 H214 V515" stroke="#8d5a2b" stroke-width="7" fill="#b5793d"/>
+    <path d="M115 360 H160 V400 H115Z M137 360 V400 M115 380 H160" stroke="#3b7bd9" stroke-width="6" fill="#bfe0ff"/>
+    <path d="M240 290 V240 H266 V312" stroke="#8d5a2b" stroke-width="7" fill="#c98b4e"/>
+    <g stroke="#7b4fa0" stroke-width="7">
+      <circle cx="430" cy="300" r="34" fill="#fbe0c6"/>
+      <path d="M398 290 Q400 256 430 258 Q462 256 462 290" fill="#b7b7b7" stroke="#8a8a8a"/>
+      <circle cx="430" cy="252" r="14" fill="#b7b7b7" stroke="#8a8a8a"/>
+      <path d="M430 334 L380 470 H480Z" fill="#b98ee0"/>
+      <path d="M410 470 V510 M450 470 V510 M398 370 L360 420 M462 370 L520 410"/>
+    </g>
+    <g stroke="#2f6fd0" stroke-width="7">
+      <circle cx="560" cy="380" r="24" fill="#fbe0c6"/>
+      <path d="M538 372 Q546 350 566 354 Q580 356 584 372" stroke="#6b3e1d" fill="#8b5a2b"/>
+      <path d="M540 404 H580 V460 H540Z" fill="#7fb2ff"/>
+      <path d="M550 460 V508 M570 460 V508 M540 414 L520 410 M580 414 L604 440"/>
+    </g>
+    <g stroke="#2a2a2a" stroke-width="5">
+      <circle cx="420" cy="296" r="2.5"/><circle cx="440" cy="296" r="2.5"/><path d="M418 312 Q430 322 442 312"/>
+      <circle cx="552" cy="378" r="2"/><circle cx="568" cy="378" r="2"/><path d="M552 390 Q560 397 568 390"/>
+    </g>
+    <path d="M492 300 C478 284 456 298 492 326 C528 298 506 284 492 300Z" stroke="#e23c4f" stroke-width="6" fill="#ff7088"/>
+    <g stroke-width="6">
+      <path d="M660 500 V440" stroke="#4caf50"/><circle cx="660" cy="428" r="14" stroke="#ff5fa2" fill="#ffd0e5"/>
+      <path d="M720 505 V455" stroke="#4caf50"/><circle cx="720" cy="444" r="12" stroke="#ff9f1c" fill="#ffe0a8"/>
+      <path d="M340 505 V462" stroke="#4caf50"/><circle cx="340" cy="452" r="11" stroke="#8e6cf0" fill="#ddd1ff"/>
+    </g>
+  </g>
+  <g font-family="'Comic Sans MS','Chalkboard SE','Marker Felt',cursive" font-weight="700" font-size="44">
+    <text x="372" y="214" fill="#7b4fa0" transform="rotate(-5 430 200)">MAMIE</text>
+    <text x="530" y="318" fill="#2f6fd0" transform="rotate(4 560 300)">LÉO</text>
+  </g>
+</svg>
