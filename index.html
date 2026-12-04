@@ -123,9 +123,8 @@ html.zoom #neige{opacity:0}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="contenu.js"></script>
 <script>
-{
+window.demarrer = function () {
   var C = window.CALENDRIER || {};
   var AN = C.annee || 2027, MO = C.mois || 1;
   var NB = new Date(AN, MO, 0).getDate();
@@ -629,7 +628,22 @@ html.zoom #neige{opacity:0}
       if (v0.bottom > bas0 - 10) window.scrollTo(0, scrollY + v0.top + v0.height / 2 - bas0 / 2);
     }
   }
-}
+};
+/* contenu.js est rechargé à chaque ouverture, pour toujours avoir les derniers mots */
+(function () {
+  var s = document.createElement('script'), lance = false;
+  function go() { if (!lance) { lance = true; window.demarrer(); } }
+  s.src = 'contenu.js?v=' + Date.now();
+  s.onload = go;
+  s.onerror = function () {
+    var s2 = document.createElement('script');
+    s2.src = 'contenu.js';
+    s2.onload = go;
+    s2.onerror = go;
+    document.body.appendChild(s2);
+  };
+  document.body.appendChild(s);
+})();
 </script>
 </body>
 </html>
