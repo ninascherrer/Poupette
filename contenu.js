@@ -24,7 +24,7 @@ window.CALENDRIER = {
 
   motDeNoel: {
     de: "Toute la famille",
-    texte: "Joyeux Noël Poupette !\nCette année, ton cadeau dure tout un mois. Chaque jour de janvier, une nouvelle fenêtre de la maison s’ouvrira sur un petit mot ou une photo de l’un de nous.\nComme ça, même quand on est loin, on est un peu avec toi tous les jours. On t’aime."
+    texte: "Joyeux Noël Poupette !\nCette année, ton cadeau dure tout un mois. Chaque jour de janvier, une nouvelle fenêtre de la maison s’ouvrira sur un petit mot ou une photo de l’un de nous.\nMême de loin, on sera un peu tous avec toi. On t’aime."
   },
 
   motParDefaut: {
