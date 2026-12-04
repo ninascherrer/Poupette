@@ -47,6 +47,14 @@ Si un jour reste vide, Poupette voit le « mot par défaut » (« Aujourd'hui, o
 - Enregistre-les au format `.mp3`. Les mémos vocaux de l'iPhone sont en `.m4a` : il faut les convertir en `.mp3`, par exemple avec un convertisseur en ligne.
 - Une minute maximum, c'est mieux : court et tendre.
 
+## La voix du bouton « Écouter »
+
+Le bouton « Écouter » prend automatiquement la voix française la plus naturelle de l'appareil.
+
+- **Le plus humain : un vrai message vocal.** Chacun peut enregistrer son mot avec son téléphone (dictaphone, mémo vocal ou message WhatsApp) et me l'envoyer. Poupette entendra alors la vraie voix de la personne au lieu d'une voix de synthèse. C'est le champ `audio` décrit plus haut.
+- **Sur iPad ou iPhone**, on peut installer une voix bien plus naturelle, gratuitement : *Réglages → Accessibilité → Contenu énoncé → Voix → Français*, puis télécharger une voix « améliorée » ou « premium » (par exemple Audrey ou Thomas). L'application la choisira toute seule.
+- **Sur Android**, la voix « Google français » est déjà assez naturelle. Si elle sonne robotique : *Paramètres → Synthèse vocale* (ou *Sortie de la synthèse vocale*) → moteur Google → installer les données vocales en français.
+
 ## Organiser la famille
 
 Message à envoyer sur le groupe de la famille :
@@ -55,7 +63,7 @@ Message à envoyer sur le groupe de la famille :
 >
 > Je vous ai attribué des jours (voir ci-dessous). Pour chaque jour, envoyez-moi **avant le 18 décembre** :
 > - un petit mot (2 à 5 phrases : un souvenir, une blague, une question à lui poser, un mot d'amour…)
-> - et, si vous voulez, une photo ou un message vocal
+> - et, si vous voulez, une photo ou un message vocal (Poupette entendra votre vraie voix !)
 >
 > Chut, c'est une surprise ! 🤫
 
